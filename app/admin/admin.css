@@ -1,0 +1,252 @@
+.admin-auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--black);
+  padding: 24px;
+}
+
+.admin-auth-card {
+  width: 100%;
+  max-width: 380px;
+  background: var(--canvas);
+  padding: 40px 32px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-auth-card h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.admin-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--brass-text);
+  font-weight: 500;
+}
+
+.admin-auth-card label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--dark);
+}
+
+.admin-auth-card input,
+.admin-auth-card textarea {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  padding: 10px 12px;
+  border: 1px solid var(--stone);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--dark);
+}
+
+.admin-auth-card button,
+.admin-page button,
+.admin-page a.button {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: var(--dark);
+  color: var(--canvas);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 3px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.admin-auth-card button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.admin-error {
+  color: #b3261e;
+  font-size: 13px;
+}
+
+.admin-page {
+  min-height: 100vh;
+  background: var(--warm);
+  padding: 32px 5vw 80px;
+}
+
+.admin-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.admin-page-header h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+.admin-header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.admin-page a.button.secondary,
+.admin-page button.secondary {
+  background: transparent;
+  color: var(--dark);
+  border: 1px solid var(--dark);
+}
+
+.admin-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 4px;
+  background: var(--canvas);
+}
+
+.admin-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  background: var(--canvas);
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--stone);
+  font-size: 14px;
+}
+
+.admin-table th {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brass-text);
+}
+
+.admin-status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.admin-status.published {
+  background: #e3f2e6;
+  color: #1f6b34;
+}
+
+.admin-status.draft {
+  background: #f1ece3;
+  color: var(--brass-text);
+}
+
+.admin-row-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.admin-row-actions a,
+.admin-row-actions button {
+  font-size: 13px;
+  color: var(--brass-text);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.admin-empty {
+  padding: 40px;
+  text-align: center;
+  color: var(--brass-text);
+  background: var(--canvas);
+  border-radius: 4px;
+}
+
+.admin-form {
+  max-width: 720px;
+  background: var(--canvas);
+  padding: 32px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--dark);
+}
+
+.admin-form input,
+.admin-form textarea {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  padding: 10px 12px;
+  border: 1px solid var(--stone);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--dark);
+}
+
+.admin-form textarea {
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  min-height: 320px;
+  resize: vertical;
+}
+
+.admin-checkbox-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px !important;
+}
+
+.admin-checkbox-row input {
+  width: auto;
+}
+
+.admin-form-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.admin-preview {
+  border: 1px solid var(--stone);
+  border-radius: 3px;
+  padding: 16px;
+  background: #fff;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.admin-preview h1,
+.admin-preview h2,
+.admin-preview h3 {
+  font-family: "Cormorant Garamond", serif;
+}
