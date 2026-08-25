@@ -175,27 +175,27 @@ export const HOME_SECTIONS_HTML = `
         </defs>
 
         <rect class="plan-zone" data-service="0" x="10" y="10" width="180" height="120" tabindex="0" role="button" aria-label="Design and space planning services"></rect>
-        <image class="zone-photo" data-service="0" x="10" y="10" width="180" height="120" clip-path="url(#zoneClip0)" preserveAspectRatio="xMidYMid slice" href="/assets/gallery/real-living-room-1.jpg"></image>
+        <image class="zone-photo" data-service="0" x="10" y="10" width="180" height="120" clip-path="url(#zoneClip0)" preserveAspectRatio="xMidYMid slice" href="/assets/services/design-planning.jpg"></image>
         <rect class="zone-wash" data-service="0" x="10" y="10" width="180" height="120" clip-path="url(#zoneClip0)"></rect>
         <text class="plan-label" x="30" y="80">Design &amp; Planning</text>
 
         <rect class="plan-zone" data-service="1" x="200" y="10" width="190" height="120" tabindex="0" role="button" aria-label="Lighting, landscape and finishes services"></rect>
-        <image class="zone-photo" data-service="1" x="200" y="10" width="190" height="120" clip-path="url(#zoneClip1)" preserveAspectRatio="xMidYMid slice" href="/assets/gallery/styles/dining-room.jpg"></image>
+        <image class="zone-photo" data-service="1" x="200" y="10" width="190" height="120" clip-path="url(#zoneClip1)" preserveAspectRatio="xMidYMid slice" href="/assets/services/lighting-finishes.jpg"></image>
         <rect class="zone-wash" data-service="1" x="200" y="10" width="190" height="120" clip-path="url(#zoneClip1)"></rect>
         <text class="plan-label" x="220" y="80">Lighting &amp; Finishes</text>
 
         <rect class="plan-zone china" data-service="2" x="10" y="140" width="180" height="120" tabindex="0" role="button" aria-label="Italy and China Roadmap"></rect>
-        <image class="zone-photo" data-service="2" x="10" y="140" width="180" height="120" clip-path="url(#zoneClip2)" preserveAspectRatio="xMidYMid slice" href="/assets/gallery/architecture/classical-villa-day.jpg"></image>
+        <image class="zone-photo" data-service="2" x="10" y="140" width="180" height="120" clip-path="url(#zoneClip2)" preserveAspectRatio="xMidYMid slice" href="/assets/services/roadmap.jpg"></image>
         <rect class="zone-wash" data-service="2" x="10" y="140" width="180" height="120" clip-path="url(#zoneClip2)"></rect>
         <text class="plan-label" x="30" y="210">Italy &amp; China Roadmap</text>
 
         <rect class="plan-zone" data-service="3" x="200" y="140" width="190" height="120" tabindex="0" role="button" aria-label="Execution and delivery services"></rect>
-        <image class="zone-photo" data-service="3" x="200" y="140" width="190" height="120" clip-path="url(#zoneClip3)" preserveAspectRatio="xMidYMid slice" href="/assets/gallery/real-walk-in-wardrobe.jpg"></image>
+        <image class="zone-photo" data-service="3" x="200" y="140" width="190" height="120" clip-path="url(#zoneClip3)" preserveAspectRatio="xMidYMid slice" href="/assets/services/execution-delivery.jpg"></image>
         <rect class="zone-wash" data-service="3" x="200" y="140" width="190" height="120" clip-path="url(#zoneClip3)"></rect>
         <text class="plan-label" x="220" y="210">Execution &amp; Delivery</text>
 
         <rect class="plan-zone" data-service="4" x="10" y="270" width="380" height="120" tabindex="0" role="button" aria-label="Furniture and design documentation services"></rect>
-        <image class="zone-photo" data-service="4" x="10" y="270" width="380" height="120" clip-path="url(#zoneClip4)" preserveAspectRatio="xMidYMid slice" href="/assets/gallery/styles/modern-living-1.jpg"></image>
+        <image class="zone-photo" data-service="4" x="10" y="270" width="380" height="120" clip-path="url(#zoneClip4)" preserveAspectRatio="xMidYMid slice" href="/assets/services/furniture-3d2d.jpg"></image>
         <rect class="zone-wash" data-service="4" x="10" y="270" width="380" height="120" clip-path="url(#zoneClip4)"></rect>
         <text class="plan-label" x="30" y="335">Furniture &amp; 3D/2D Design</text>
       </svg>
