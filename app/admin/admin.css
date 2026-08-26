@@ -218,6 +218,69 @@
   line-height: 1.6;
   min-height: 320px;
   resize: vertical;
+  border-top: none;
+  border-radius: 0 0 3px 3px;
+}
+
+.admin-cover-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.admin-cover-row input[type="url"] {
+  flex: 1;
+}
+
+.admin-cover-preview {
+  margin-top: 10px;
+  width: 100%;
+  max-width: 280px;
+  max-height: 160px;
+  object-fit: cover;
+  border-radius: 3px;
+  border: 1px solid var(--stone);
+}
+
+.md-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 8px;
+  background: #f4f0e8;
+  border: 1px solid var(--stone);
+  border-bottom: none;
+  border-radius: 3px 3px 0 0;
+}
+
+.md-toolbar-divider {
+  width: 1px;
+  background: var(--stone);
+  margin: 2px 4px;
+}
+
+.admin-page .md-toolbar button,
+.admin-page .admin-cover-row button.secondary {
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0;
+  text-transform: none;
+  background: #fff;
+  color: var(--dark);
+  border: 1px solid var(--stone);
+  padding: 6px 10px;
+  border-radius: 3px;
+}
+
+.admin-page .md-toolbar button:hover,
+.admin-page .admin-cover-row button.secondary:hover {
+  background: var(--stone);
+}
+
+.admin-page .md-toolbar button:disabled,
+.admin-page .admin-cover-row button.secondary:disabled {
+  opacity: 0.6;
+  cursor: default;
 }
 
 .admin-checkbox-row {
